@@ -1,0 +1,8 @@
+{
+  "filename": "TxDb.Btaurus.UCSC.bosTau9.refGene_3.10.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "TxDb.Btaurus.UCSC.bosTau9.refGene",
+  "source_ver": "src/contrib/TxDb.Btaurus.UCSC.bosTau9.refGene_3.10.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/TxDb.Btaurus.UCSC.bosTau9.refGene_3.10.0.tar.gz",
+  "version": "3.10.0"
+}
